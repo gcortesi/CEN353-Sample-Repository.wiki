@@ -1,1 +1,1 @@
-Welcome to the CEN353-Group-1 wiki! Put your content here!!
+Welcome to the CEN353-Sample wiki! You will create your own group GITHUB repository like this one and put your content in this area!!
